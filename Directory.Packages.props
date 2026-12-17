@@ -1,0 +1,21 @@
+<Project>
+  <!-- Every package version in one place, pinned exactly. A new package needs
+       the project owner's OK first. -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- BepInEx feed-->
+    <PackageVersion Include="BepInEx.Analyzers" Version="1.0.8" />
+    <PackageVersion Include="BepInEx.Core" Version="5.4.21" />
+    <PackageVersion Include="BepInEx.PluginInfoProps" Version="1.1.0" />
+
+    <!-- Unity (UnityPlayer.dll: 2021.3.45f2). -->
+    <PackageVersion Include="UnityEngine.Modules" Version="2021.3.45" />
+
+    <!-- nuget.org -->
+    <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.2" />
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
+  </ItemGroup>
+</Project>

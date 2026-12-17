@@ -1,0 +1,31 @@
+<Project>
+  <!-- Settings shared by every project. BepInEx 5 runs the plugins on the
+       game's Mono runtime, which loads .NET Framework 4.7.2 assemblies. -->
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <AnalysisLevel>latest</AnalysisLevel>
+
+    <!-- One version for the whole set: the features are released together. -->
+    <Version>0.4.0</Version>
+    <Authors>RetoldStories Authors</Authors>
+
+    <!-- All output in artifacts/ (bin, obj, per project and configuration). -->
+    <UseArtifactsOutput>true</UseArtifactsOutput>
+
+    <!-- The game's own assemblies are not packages and never go into the
+         repository: they come from the project's data folder next to it.
+         Override with -p:GameManaged=<folder>\ -->
+    <GameManaged Condition="'$(GameManaged)' == ''"
+      >$(MSBuildThisFileDirectory)..\data\research\game\managed\</GameManaged>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Builds net472 without the .NET Framework targeting pack installed. -->
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" PrivateAssets="all" />
+  </ItemGroup>
+</Project>
