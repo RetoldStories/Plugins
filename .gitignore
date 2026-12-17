@@ -1,0 +1,8 @@
+# Build output (UseArtifactsOutput in Directory.Build.props) and IDE state.
+artifacts/
+bin/
+obj/
+.vs/
+*.user
+# Results of dotnet test.
+TestResults/
