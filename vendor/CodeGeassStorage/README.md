@@ -29,5 +29,5 @@ two data folders, then, with the game closed, set `AppDataRoot` (the folder
 that holds the copied `LocalLow`) and `Enabled = true` in
 `BepInEx\config\CodeGeassStorage.ini`. The file explains each setting.
 
-The plugin needs the complete core libraries in `unstripped_corlib` in the game
-folder.
+The plugin needs BepInEx with the complete core libraries, set up as in the
+[repository README](../../README.md#2-complete-core-libraries).
