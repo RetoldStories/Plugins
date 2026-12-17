@@ -2,4 +2,7 @@
   <Folder Name="/src/">
     <Project Path="src/CglsRedirect/CglsRedirect.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CglsRedirect.Tests/CglsRedirect.Tests.csproj" />
+  </Folder>
 </Solution>
