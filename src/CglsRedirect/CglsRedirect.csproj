@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Installed as BepInEx\plugins\CglsRedirect\CglsRedirect.dll. Its
+       settings are stored in BepInEx\config\cgls.redirect.cfg, named after
+       the plugin GUID. -->
+  <PropertyGroup>
+    <AssemblyName>CglsRedirect</AssemblyName>
+    <RootNamespace>Cgls.Redirect</RootNamespace>
+    <Description>Redirects the game to a server, forwards its log</Description>
+    <BepInExPluginGuid>cgls.redirect</BepInExPluginGuid>
+    <BepInExPluginName>CGLS server redirect</BepInExPluginName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BepInEx.Analyzers" PrivateAssets="all" />
+    <PackageReference Include="BepInEx.Core" />
+    <PackageReference Include="BepInEx.PluginInfoProps" />
+    <PackageReference Include="UnityEngine.Modules" IncludeAssets="compile" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference
+      Include="Assembly-CSharp"
+      HintPath="$(GameManaged)Assembly-CSharp.dll"
+      Private="false"
+    />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="CglsRedirect.Tests" />
+  </ItemGroup>
+</Project>
